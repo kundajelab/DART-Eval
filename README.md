@@ -27,7 +27,7 @@ In the following commands, `$MODEL` represents the evaluated DNALM architecture,
 
 ### Task 1: Prioritizing Known Regulatory Elements
 
-All inputs, intermediate files, and outputs for this task are available for download at [`syn60581046`](https://www.synapse.org/Synapse:syn60581043).
+All inputs, intermediate files, and outputs for this task are available for download at [`syn60581046`](https://www.synapse.org/Synapse:syn60581046).
 
 #### Inputs
 
@@ -166,7 +166,7 @@ All inputs, intermediate files, and outputs for this task are available for down
 
 #### Inputs
 
-This task utilizes ATAC-Seq experimental readouts from five cell lines. Input files are available at [`syn60581166`](https://www.synapse.org/Synapse:syn60756095). This directory should be cloned to `$DART_WORK_DIR/task_3_peak_classification/input_data`.
+This task utilizes ATAC-Seq experimental readouts from five cell lines. Input files are available at [`syn60581166`](https://www.synapse.org/Synapse:syn60581166). This directory should be cloned to `$DART_WORK_DIR/task_3_peak_classification/input_data`.
 <!-- 
 For this task, let `$CELL_TYPE` represent one of the following cell lines: `GM12878`, `H1ESC`, `HEPG2`, `IMR90`, or `K562`. -->
 
